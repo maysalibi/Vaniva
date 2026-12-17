@@ -1,0 +1,22 @@
+{
+  "user": {
+    "name": "Marie",
+    "preferred_language": "fr"
+  },
+  "assistant": {
+    "name": "Vaniva",
+    "wake_word": "Hey Vaniva",
+    "theme": "light"
+  },
+  "ai": {
+    "provider": "openai_compatible",
+    "model": "gpt-4o-mini",
+    "base_url": "https://api.openai.com/v1",
+    "api_key_env": "VANIVA_AI_API_KEY"
+  },
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8000
+  },
+  "note": "Do not store API keys in this file. Use .env or the Settings screen."
+}
